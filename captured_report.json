@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "mode": "offline_fixture",
+  "evaluated_at": "2026-12-26T14:28:46.220017+00:00",
+  "chain_identity": {
+    "expected_chain_id": 19480,
+    "verified_chain_id": null,
+    "reported_chain_id": null,
+    "status": "unverified"
+  },
+  "rpc": {
+    "source": "https://rpc.testnet.qms.finance",
+    "status": "unavailable",
+    "http_status": 403
+  },
+  "explorer": {
+    "source": "https://testnet.qmsscan.io/api?module=block&action=eth_block_number",
+    "status": "progressing",
+    "height_delta": 2,
+    "age_seconds": 0.0,
+    "interval_seconds": 12.2395,
+    "first_height": 224702,
+    "last_height": 224704
+  },
+  "finding": "explorer_progress_observed_chain_identity_unverified",
+  "limitations": [
+    "Explorer head observations are not proof of chain identity, consensus finality, uptime or network-wide health.",
+    "An observed 403 indicates unavailable direct RPC access from that client, not chain outage.",
+    "No progress over one sampling interval is not proof of outage.",
+    "Historical evaluation time is not a live check."
+  ]
+}

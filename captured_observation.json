@@ -1,0 +1,23 @@
+{
+  "kind": "captured_observation",
+  "evaluated_at": "2026-12-26T14:28:46.220017+00:00",
+  "rpc": {
+    "http_status": 403,
+    "chain_id": null,
+    "note": "Two earlier read-only eth_chainId probes returned HTTP 403; not retried."
+  },
+  "explorer_samples": [
+    {
+      "utc": "2026-12-26T14:28:33.980517+00:00",
+      "height": 224702,
+      "latency_ms": 377,
+      "http_status": 200
+    },
+    {
+      "utc": "2026-12-26T14:28:46.220017+00:00",
+      "height": 224704,
+      "latency_ms": 239,
+      "http_status": 200
+    }
+  ]
+}
